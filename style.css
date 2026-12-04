@@ -1,0 +1,77 @@
+/* Pengaturan dasar halaman */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #333;
+    margin: 0;
+    padding: 30px;
+    line-height: 1.6;
+}
+
+/* Judul utama */
+h1 {
+    color: #2563a6;
+    text-align: center;
+    font-size: 32px;
+}
+
+/* Garis pembatas */
+hr {
+    border: none;
+    height: 2px;
+    background-color: #b5cde5;
+    margin: 20px 0;
+}
+
+/* Foto profil */
+img {
+    display: block;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 20px auto;
+    border: 4px solid #2563a6;
+}
+
+/* Judul bagian */
+h2 {
+    color: #2563a6;
+    margin-top: 25px;
+}
+
+/* Paragraf */
+p {
+    font-size: 16px;
+    text-align: justify;
+}
+
+/* Daftar sosial media */
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+/* Link Instagram */
+a {
+    display: inline-block;
+    background-color: #2563a6;
+    color: white;
+    padding: 10px 18px;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+/* Efek saat kursor diarahkan */
+a:hover {
+    background-color: #174575;
+}
+
+/* Footer */
+body > p:last-child {
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+    margin-top: 25px;
+}
